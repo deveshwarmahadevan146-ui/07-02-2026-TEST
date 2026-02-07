@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Table Design</title>
+    <style>
+      table {
+        border-collapse: collapse;
+        width: 80%;
+      }
+
+      table,
+      th,
+      td {
+        border: 1px solid black;
+      }
+
+      th,
+      td {
+        padding: 10px;
+        text-align: center;
+      }
+
+      table {
+        margin: 20px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Table Design</h1>
+
+    <table>
+      <tr>
+        <th>Item</th>
+        <th>Quantity</th>
+        <th>Price</th>
+      </tr>
+      <tr>
+        <td rowspan="2">Fruits</td>
+        <td>Apple</td>
+        <td>$2</td>
+      </tr>
+      <tr>
+        <td>Banana</td>
+        <td>$1</td>
+      </tr>
+      <tr>
+        <td colspan="2">Total</td>
+        <td>$3</td>
+      </tr>
+    </table>
+  </body>
+</html>
